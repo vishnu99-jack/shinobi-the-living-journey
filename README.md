@@ -1,16 +1,16 @@
-﻿# SHINOBI — The Living Journey
+# SHINOBI — The Living Journey
 
-A static browser game built with HTML, CSS, vanilla JavaScript and Canvas. No build step, backend, or external assets are required.
+A lightweight static Canvas game built with HTML, CSS and vanilla JavaScript. Open `index.html` in a modern browser or publish the repository root with GitHub Pages. No build step, backend or external assets are required.
 
 ## Story Journey
 
-Open `index.html` in a modern browser or publish the repository root with GitHub Pages.
-
 - **WASD / Arrow Keys:** move
 - **E / Space:** interact
-- **Touch:** use the directional pad and nearby action prompt
+- **Touch:** hold the directional pad and use the interaction prompt
+- **Mission Board:** view or resume missions and open the Journey Record
+- **Settings:** toggle sound, return to the menu or reset the story save
 
-Create a shinobi, meet the village, and investigate the D-rank mission **The Missing Supplies**. Story progress is stored in this browser with localStorage.
+The first journey contains four D-rank missions: **The Missing Supplies**, **Two Voices**, **The Forest Trail**, and **A Choice for the Village**. Training Ground exercises are optional. Character, location, mission progress, choices, rewards, training and records save in this browser’s localStorage.
 
 ## Endless Journey
 
@@ -19,7 +19,7 @@ Create a shinobi, meet the village, and investigate the D-rank mission **The Mis
 - **P:** pause or resume
 - **R:** restart
 
-Chakra adds 25 points and scrolls add 100. Runner best score is stored separately in localStorage.
+Run until a collision or fall. Terrain speed and obstacle patterns increase over time. Chakra Orbs add 10 points; scrolls add 50. Best score and survival time save locally.
 
 ## GitHub Pages
 
