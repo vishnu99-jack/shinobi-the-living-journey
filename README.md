@@ -11,6 +11,7 @@ A lightweight static Canvas game built with HTML, CSS and vanilla JavaScript. Op
 - **Settings:** toggle sound, return to the menu or reset the story save
 - The story HUD shows the active mission, current objective, destination and live distance. The compass and world marker follow the objective; **GUIDE ON/OFF** persists with the save.
 - Objective changes are saved in the journey state and surfaced with short completion/new-objective notifications.
+- The Mission Board marks completed, current and upcoming steps for each of the four story missions.
 - Story movement is time-based, so walking speed remains consistent across different frame rates.
 
 The first journey contains four D-rank missions: **The Missing Supplies**, **Two Voices**, **The Forest Trail**, and **A Choice for the Village**. Training Ground exercises are optional. Character, location, mission progress, choices, rewards, training and records save in this browser’s localStorage.
