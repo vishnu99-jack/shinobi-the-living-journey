@@ -34,7 +34,7 @@ All four images were generated for this project. No Naruto screenshots, official
 - Transparent sprite atlas alpha checked.
 - Every manifest image path resolves from the repository root.
 - JavaScript syntax checks and Git whitespace checks passed.
-- Phase 4.2 assets are present on `main`; GitHub Pages run #19 succeeded. Phase 4.3 changes are being prepared in this checkpoint.
+- Phase 4.2 assets are present on `main`; GitHub Pages run #19 succeeded. Phase 4.3 commit `edad117` was deployed successfully by Pages run #20.
 
 ## Phase 4.3 interaction update
 

@@ -37,7 +37,9 @@ This is a coherent visual-asset checkpoint, not the full transformation. The pla
 - Local browser playtest with a disposable QA save — passed: part inspection and collection, invalid sequence rejection, pointer drag placement, click-select placement, required pin rotation, reset, successful test animation, Mission 1 objective progression, and progress restoration after reload.
 - Local browser console — no errors or warnings during the repair playtest.
 - The QA seed page and local test server were removed/stopped after testing.
+- GitHub Pages workflow run #20 for commit `edad117` completed successfully. A direct HTTP check returned the Phase 4.3 root HTML, and `game.js`, `interaction-engine.js`, and `phase4-interactions.css` each returned HTTP 200.
+- The in-app browser view retained its earlier Phase 4.2 cached HTML after deployment; the direct HTTP response was current. A hard refresh may be needed if a player sees the old page.
 
 ### Phase 4.3 scope and remaining work
 
-This checkpoint completes the cart-repair gameplay slice, not the full Phase 4.3 transformation. Mission 2 evidence reconstruction, Mission 3 symbol and bridge mechanics, Mission 4 physical resource assignment, voiced dialogue, NPC gesture animation, dedicated illustrated puzzle-part assets, real-device touch testing, a full unseeded Mission 1 playthrough, and the new GitHub Pages deployment check remain outstanding. The other missions, Journey Record, and endless runner were not exercised in this checkpoint.
+This checkpoint completes the cart-repair gameplay slice, not the full Phase 4.3 transformation. Mission 2 evidence reconstruction, Mission 3 symbol and bridge mechanics, Mission 4 physical resource assignment, voiced dialogue, NPC gesture animation, dedicated illustrated puzzle-part assets, real-device touch testing, and a full unseeded Mission 1 playthrough remain outstanding. The other missions, Journey Record, and endless runner were not exercised in this checkpoint.
